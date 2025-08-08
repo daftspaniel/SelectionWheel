@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SelectionWheel/static/css/main.64c00e28.css",
+    "main.js": "/SelectionWheel/static/js/main.5e03faf6.js",
+    "index.html": "/SelectionWheel/index.html",
+    "main.64c00e28.css.map": "/SelectionWheel/static/css/main.64c00e28.css.map",
+    "main.5e03faf6.js.map": "/SelectionWheel/static/js/main.5e03faf6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64c00e28.css",
+    "static/js/main.5e03faf6.js"
+  ]
+}
